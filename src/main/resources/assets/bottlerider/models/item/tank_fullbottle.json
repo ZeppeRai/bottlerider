@@ -1,0 +1,32 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "bottlerider:item/tank_fullbottle_closed"
+  },
+  "base": {
+    "parent": "bottlerider:item/tank_fullbottle_2d_closed"
+  },
+  "perspectives": {
+    "firstperson_righthand": {
+      "parent": "bottlerider:item/tank_fullbottle_3d_closed"
+    },
+    "firstperson_lefthand": {
+      "parent": "bottlerider:item/tank_fullbottle_3d_closed"
+    },
+    "thirdperson_righthand": {
+      "parent": "bottlerider:item/tank_fullbottle_3d_closed"
+    },
+    "thirdperson_lefthand": {
+      "parent": "bottlerider:item/tank_fullbottle_3d_closed"
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "bottlerider:open": 1
+      },
+      "model": "bottlerider:item/tank_fullbottle_open"
+    }
+  ]
+}

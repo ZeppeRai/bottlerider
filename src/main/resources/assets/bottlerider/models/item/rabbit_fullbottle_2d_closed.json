@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bottlerider:item/rabbit_fullbottle_closed"
+  }
+}

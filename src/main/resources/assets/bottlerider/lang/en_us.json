@@ -1,0 +1,12 @@
+{
+  "item.bottlerider.rabbit_fullbottle": "Rabbit FullBottle",
+  "item.bottlerider.tank_fullbottle": "Tank FullBottle",
+  "itemGroup.bottlerider": "Bottlerider",
+  "tooltip.bottlerider.shaken.true": "Shaken",
+  "tooltip.bottlerider.shaken.false": "Not shaken",
+  "tooltip.bottlerider.open.true": "Cap: open",
+  "tooltip.bottlerider.open.false": "Cap: closed",
+  "subtitles.bottlerider.fullbottle.shake": "Bottle rattles",
+  "subtitles.bottlerider.fullbottle.cap_open": "Bottle cap opens",
+  "subtitles.bottlerider.fullbottle.cap_close": "Bottle cap closes"
+}

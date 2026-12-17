@@ -1,0 +1,32 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "bottlerider:item/rabbit_fullbottle_closed"
+  },
+  "base": {
+    "parent": "bottlerider:item/rabbit_fullbottle_2d_closed"
+  },
+  "perspectives": {
+    "firstperson_righthand": {
+      "parent": "bottlerider:item/rabbit_fullbottle_3d_closed"
+    },
+    "firstperson_lefthand": {
+      "parent": "bottlerider:item/rabbit_fullbottle_3d_closed"
+    },
+    "thirdperson_righthand": {
+      "parent": "bottlerider:item/rabbit_fullbottle_3d_closed"
+    },
+    "thirdperson_lefthand": {
+      "parent": "bottlerider:item/rabbit_fullbottle_3d_closed"
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "bottlerider:open": 1
+      },
+      "model": "bottlerider:item/rabbit_fullbottle_open"
+    }
+  ]
+}

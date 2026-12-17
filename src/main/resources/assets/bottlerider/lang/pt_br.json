@@ -1,0 +1,12 @@
+{
+  "item.bottlerider.rabbit_fullbottle": "FullBottle Coelho",
+  "item.bottlerider.tank_fullbottle": "FullBottle Tanque",
+  "itemGroup.bottlerider": "Bottlerider",
+  "tooltip.bottlerider.shaken.true": "Chacoalhada",
+  "tooltip.bottlerider.shaken.false": "Nao chacoalhada",
+  "tooltip.bottlerider.open.true": "Tampa: aberta",
+  "tooltip.bottlerider.open.false": "Tampa: fechada",
+  "subtitles.bottlerider.fullbottle.shake": "Garrafa chacoalha",
+  "subtitles.bottlerider.fullbottle.cap_open": "Tampa abre",
+  "subtitles.bottlerider.fullbottle.cap_close": "Tampa fecha"
+}

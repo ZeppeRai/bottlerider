@@ -1,0 +1,32 @@
+{
+  "fullbottle.shake": {
+    "subtitle": "subtitles.bottlerider.fullbottle.shake",
+    "sounds": [
+      {
+        "name": "minecraft:block.chain.hit",
+        "type": "event",
+        "pitch": 1.7
+      }
+    ]
+  },
+  "fullbottle.cap_open": {
+    "subtitle": "subtitles.bottlerider.fullbottle.cap_open",
+    "sounds": [
+      {
+        "name": "minecraft:block.iron_trapdoor.open",
+        "type": "event",
+        "pitch": 1.9
+      }
+    ]
+  },
+  "fullbottle.cap_close": {
+    "subtitle": "subtitles.bottlerider.fullbottle.cap_close",
+    "sounds": [
+      {
+        "name": "minecraft:block.iron_trapdoor.close",
+        "type": "event",
+        "pitch": 1.9
+      }
+    ]
+  }
+}
